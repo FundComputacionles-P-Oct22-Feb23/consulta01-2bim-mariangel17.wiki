@@ -18,7 +18,7 @@ Versiones de la distribución de GNU/Linux Ubuntu
 
 Versiones de la distribución de MacOs
 
-![grafica cuadro sinoptico tendencias de diseño profesional crema (5)](https://user-images.githubusercontent.com/115736474/213383801-4bbca519-f3f6-4628-a408-d49c9e9f6358.png)
+![image](https://user-images.githubusercontent.com/115736474/213463440-c0d2a543-9439-49c6-b79a-a4cabd396d95.png)
 
 Bibliografìa:
 
