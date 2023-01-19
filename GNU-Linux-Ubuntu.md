@@ -8,3 +8,5 @@
 ## Bibliografía
 
 * Ubuntu Wiki. (s/f). Ubuntu.com. Recuperado el 19 de enero de 2023, de https://wiki.ubuntu.com/Releases
+
+## [Ir al inicio](https://github.com/FundComputacionles-P-Oct22-Feb23/consulta01-2bim-mariangel17/wiki/Home)
