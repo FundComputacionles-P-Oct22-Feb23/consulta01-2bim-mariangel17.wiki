@@ -6,3 +6,6 @@
 ## Bibliografía
 
 * Windows versions. (s/f). PCMAG. Recuperado el 19 de enero de 2023, de https://www.pcmag.com/encyclopedia/term/windows-versions
+
+
+[Home](https://github.com/FundComputacionles-P-Oct22-Feb23/consulta01-2bim-mariangel17/wiki/Home)
