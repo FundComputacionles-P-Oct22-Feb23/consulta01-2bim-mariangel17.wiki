@@ -5,3 +5,5 @@
 
 ## Bibliografía
 * Leheida, T. (2022, octubre 7). All macOS versions from 2001 to 2022. Setapp. https://setapp.com/how-to/full-list-of-all-macos-versions
+
+## [Ir al inicio](https://github.com/FundComputacionles-P-Oct22-Feb23/consulta01-2bim-mariangel17/wiki/Home)
