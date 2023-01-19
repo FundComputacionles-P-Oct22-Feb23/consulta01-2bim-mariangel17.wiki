@@ -1,4 +1,4 @@
-# Versiones de la distribución de MacOs
+## Versiones de la distribución de MacOs
 
 ![image](https://user-images.githubusercontent.com/115736474/213463440-c0d2a543-9439-49c6-b79a-a4cabd396d95.png)
 
