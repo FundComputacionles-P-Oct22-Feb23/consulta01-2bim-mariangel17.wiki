@@ -2,12 +2,12 @@
 
 Versiones de Windows
 
-![grafica cuadro sinoptico tendencias de diseño profesional crema (1)](https://user-images.githubusercontent.com/115736474/213362686-aa4c47cd-4218-45a3-89ac-7fa5f848da47.png)
+![image](https://user-images.githubusercontent.com/115736474/213523562-7bd748ee-9c34-48e3-bf3b-1fcedabf4496.png)
 
 
 Versiones de la distribución de GNU/Linux Debian
 
-![grafica cuadro sinoptico tendencias de diseño profesional crema (2)](https://user-images.githubusercontent.com/115736474/213367234-4ee56cc5-b872-4566-b2b9-22603130b567.png)
+![image](https://user-images.githubusercontent.com/115736474/213524878-6d575cea-a393-45ca-b8da-05f740a33c2a.png)
 
 Versiones de la distribución de GNU/Linux Ubuntu
 
